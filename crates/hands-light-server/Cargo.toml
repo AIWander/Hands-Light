@@ -1,0 +1,24 @@
+[package]
+name = "hands-light-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "hands_light_server"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hands-light"
+path = "src/main.rs"
+
+[dependencies]
+hands-light-core = { path = "../hands-light-core" }
+hands-light-windows = { path = "../hands-light-windows" }
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+

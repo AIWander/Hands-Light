@@ -1,0 +1,9 @@
+/target/
+/dist/
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+.DS_Store
+
